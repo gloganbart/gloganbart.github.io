@@ -1,9 +1,24 @@
 ---
 layout: page
 title: Projects
+description: Data compilations and tools by G. Logan Bartholomew, including calculated triplet energies for common photocatalysts.
 ---
 
-### Tabulated Triplet Energies
+<p class="lede">Reference data and tools I've built and found useful. If you use one of these,
+I'd be glad to hear about it.</p>
+
+## Cheminformatic analysis of skeletal edits
+
+A platform for quantifying how much each core-atom transformation expands the chemical space
+reachable from a given library of heteroaromatics &mdash; a way of deciding which skeletal
+editing methods are worth developing. Described in
+*[J. Med. Chem.](https://pubs.acs.org/doi/abs/10.1021/acs.jmedchem.4c02839)* **2025**, *68*, 6027.
+
+---
+
+## Tabulated Triplet Energies
+
+<p class="note">Click a column header to sort.</p>
 
 A compilation of triplet energies for various commonly used photoredox catalysts and photosensitizers. This is also available as a [PDF]({{ site.url }}/pdfs/TripletEnergies_Calculated.pdf) and a [Spreadsheet]({{ site.url }}/pdfs/TripletEnergies_Calculated.xlsx).
 
@@ -31,7 +46,7 @@ These energies were calculated using the B3LYP-D3 density functional and cc-PVTZ
 | [Ru(4,4’-dCF<sub>3</sub>bpy)<sub>3</sub>]Cl<sub>3</sub> | 53.8         | –               |
 
 
-#### References
+### References
 <sup>1</sup> Glorius et. al, *Chem. Soc. Rev.* **2018**, *47*, 7190–7202
 
 <sup>2</sup> Wenger et. al, *J. Am. Chem. Soc.* **2022**, *144*, 963–976

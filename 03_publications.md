@@ -1,0 +1,188 @@
+---
+layout: page
+title: Publications
+description: Peer-reviewed publications of G. Logan Bartholomew, with a short plain-language summary of each paper.
+---
+
+<p class="lede">Peer-reviewed work, newest first. Each entry has a short summary of what the
+paper does. Type to filter by title, journal, year, author, or keyword.</p>
+
+<div class="filter-bar">
+  <label class="sr-only" for="pub-filter">Filter publications</label>
+  <input type="search" id="pub-filter" placeholder="Filter publications…" autocomplete="off">
+  <span id="pub-count" class="filter-count"></span>
+</div>
+
+<ol class="pub-list" id="pub-list">
+
+<li class="pub">
+  <span class="pub-year">2026</span>
+  <h3>Higher-Level Strategies for Computer-Aided Retrosynthesis</h3>
+  <p class="pub-meta">
+    J. Roh, J. F. Joung, K. Yu, Z. Tu, <strong>G. L. Bartholomew</strong>, O. A. Santiago-Reyes,
+    M. H. Fong, R. Sarpong, S. E. Reisman, C. W. Coley.<br>
+    <em>ACS Central Science</em> <strong>2026</strong>, <em>5</em>, 345.
+  </p>
+  <p>Computer-aided synthesis planning usually commits to specific reagents, leaving groups, and
+  protecting-group manipulations far too early, which makes the search tree explode for complex
+  targets. This work reasons at the level of synthons instead: chemically equivalent precursors
+  are treated as a single option, so the planner concentrates first on the bonds that build the
+  skeleton and defers tactical choices to a later stage. The result is a shorter, narrower search,
+  and strategies that read the way a chemist would describe them. Case studies cover complex drugs
+  and natural products.</p>
+  <p class="pub-actions">
+    <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13022727/">Journal article</a> ·
+    <a href="#" class="pdf-link pdf-missing" title="Add a PDF link here">PDF — add link</a>
+  </p>
+</li>
+
+<li class="pub">
+  <span class="pub-year">2026</span>
+  <h3>Structure–Activity Relationships among Inhibitors of <em>Acinetobacter baumannii</em> and <em>Klebsiella pneumoniae</em> 1-Deoxy-<span class="smallcaps">D</span>-xylulose 5-Phosphate Reductoisomerase (DXR/IspC)</h3>
+  <p class="pub-meta">
+    M. Girma, M. B. Dufrisne, A. Sehgal, A. Dailey, K. Heidel, D. Bague, X. Wang,
+    <strong>G. L. Bartholomew</strong>, R. Beck, S. Kirby, H. Ball, M. Zainab, S. H. Lee,
+    I. Soojhawon, S. M. Noble, C. S. Dowd, R. D. Couch.<br>
+    <em>ACS Infectious Diseases</em> <strong>2026</strong>, <em>12</em>, 2203.
+  </p>
+  <p>IspC is the first committed enzyme of the MEP pathway for isoprenoid biosynthesis. Bacteria
+  need it and humans do not, which makes it an appealing antibiotic target against two
+  drug-resistant nosocomial pathogens. The natural products that inhibit it are poorly
+  bioavailable, so this study synthesizes analogs and maps their structure–activity relationships
+  against both enzymes, alongside whole-cell susceptibility testing. A prodrug series improves
+  activity substantially, and crystal structures of the <em>A. baumannii</em> enzyme bound to
+  selected analogs give a structural basis for further optimization.</p>
+  <p class="pub-actions">
+    <a href="https://pubs.acs.org/aidcbc/article/12/7/2203/5205296/Structure-Activity-Relationships-among-Inhibitors">Journal article</a> ·
+    <a href="#" class="pdf-link pdf-missing" title="Add a PDF link here">PDF — add link</a>
+  </p>
+</li>
+
+<li class="pub">
+  <span class="pub-year">2025</span>
+  <h3>Skeletal Editing Strategies Driven by Total Synthesis</h3>
+  <p class="pub-meta">
+    S. F. Kim,<sup>‡</sup> C. Amber,<sup>‡</sup> <strong>G. L. Bartholomew</strong>,<sup>‡</sup>
+    R. Sarpong. <span class="footnote">(<sup>‡</sup> equal contribution)</span><br>
+    <em>Accounts of Chemical Research</em> <strong>2025</strong>, <em>58</em>, 1786–1800.
+  </p>
+  <p>An account of how the demands of total synthesis drive the invention of single-atom skeletal
+  edits. Precisely modifying a molecular core enables retrosynthetic disconnections that are
+  conceptually simple but hard to execute by conventional bond-forming logic. This piece traces how
+  particular targets motivated particular methods, and how those methods then generalized well
+  beyond the targets that prompted them.</p>
+  <p class="pub-actions">
+    <a href="https://pubs.acs.org/doi/abs/10.1021/acs.accounts.5c00174">Journal article</a> ·
+    <a href="#" class="pdf-link pdf-missing" title="Add a PDF link here">PDF — add link</a>
+  </p>
+</li>
+
+<li class="pub">
+  <span class="pub-year">2025</span>
+  <h3>Cheminformatic Analysis of Core-Atom Transformations in Pharmaceutically Relevant Heteroaromatics</h3>
+  <p class="pub-meta">
+    <strong>G. L. Bartholomew</strong>, L. J. Karas, R. M. Eason, C. S. Yeung, M. S. Sigman, R. Sarpong.<br>
+    <em>Journal of Medicinal Chemistry</em> <strong>2025</strong>, <em>68</em>, 6027–6040.
+  </p>
+  <p>Heteroaromatics underpin a large share of pharmaceuticals, and skeletal edits that swap,
+  insert, or delete core atoms reach territory that peripheral functionalization cannot. Which
+  edits are worth the effort, though, had never been quantified. This work builds a cheminformatic
+  platform that measures how far each transformation expands accessible chemical space across large
+  libraries, giving a framework for prioritizing methods development — particularly for late-stage
+  diversification in a discovery campaign.</p>
+  <p class="pub-actions">
+    <a href="https://pubs.acs.org/doi/abs/10.1021/acs.jmedchem.4c02839">Journal article</a> ·
+    <a href="#" class="pdf-link pdf-missing" title="Add a PDF link here">PDF — add link</a>
+  </p>
+</li>
+
+<li class="pub">
+  <span class="pub-year">2025</span>
+  <h3>Phototransposition of Indazoles to Benzimidazoles: Tautomer-Dependent Reactivity, Wavelength Dependence, and Continuous Flow Studies</h3>
+  <p class="pub-meta">
+    <strong>G. L. Bartholomew</strong>, S. F. Kim, Y. Oyamada, F. Sbordone, J. A. Carroll,
+    J. E. Jurczyk, C. S. Yeung, C. Barner-Kowollik, R. Sarpong.<br>
+    <em>Angewandte Chemie International Edition</em> <strong>2025</strong>, <em>64</em>, e202423803.
+  </p>
+  <p>Converting an indazole into a benzimidazole means moving a nitrogen — a transposition long
+  known to proceed only in poor yield under harsh UVC light. The key observation here is that the
+  two tautomers behave differently: the 2<em>H</em> form absorbs further toward the visible, so
+  N2-derivatized substrates react efficiently under milder UVB or UVA irradiation. Yield tracks
+  electron density at N2, which gives a predictive handle on scope, and a continuous-flow protocol
+  takes the reaction to preparative scale.</p>
+  <p class="pub-actions">
+    <a href="https://onlinelibrary.wiley.com/doi/10.1002/anie.202423803">Journal article</a> ·
+    <a href="#" class="pdf-link pdf-missing" title="Add a PDF link here">PDF — add link</a>
+  </p>
+</li>
+
+<li class="pub">
+  <span class="pub-year">2024</span>
+  <h3><sup>14</sup>N to <sup>15</sup>N Isotopic Exchange of Nitrogen Heteroaromatics through Skeletal Editing</h3>
+  <p class="pub-meta">
+    <strong>G. L. Bartholomew</strong>, S. L. Kraus, L. J. Karas, F. Carpaneto, R. Bennett,
+    M. S. Sigman, C. S. Yeung, R. Sarpong.<br>
+    <em>Journal of the American Chemical Society</em> <strong>2024</strong>, <em>146</em>, 2950.
+  </p>
+  <p>Isotopically labeled heteroaromatics are normally built up from labeled starting materials,
+  which is expensive and inflexible. This method instead exchanges the nitrogen already in the ring
+  of a finished compound, through a mild, direct, one-pot transaminative sequence that opens and
+  recloses the ring. Because the label goes in last, the method applies to complex molecules late
+  in a route.</p>
+  <p class="pub-actions">
+    <a href="https://pubs.acs.org/doi/10.1021/jacs.3c11515">Journal article</a> ·
+    <a href="{{ '/pdfs/bartholomew-et-al-2024-14n-to-15n-isotopic-exchange-of-nitrogen-heteroaromatics-through-skeletal-editing.pdf' | absolute_url }}" class="pdf-link">PDF</a>
+  </p>
+</li>
+
+<li class="pub">
+  <span class="pub-year">2022</span>
+  <h3>Skeletal Editing of Pyrimidines to Pyrazoles by Formal Carbon Deletion</h3>
+  <p class="pub-meta">
+    <strong>G. L. Bartholomew</strong>, F. Carpaneto, R. Sarpong.<br>
+    <em>Journal of the American Chemical Society</em> <strong>2022</strong>, <em>144</em>, 22309.
+  </p>
+  <p>A practical method for deleting a carbon from a pyrimidine to give the corresponding pyrazole,
+  in high yield and with broad functional group tolerance. In practice it lets a chemist exploit the
+  directing ability and predictable functionalization of a pyrimidine throughout a synthesis, then
+  convert it to a pyrazole at the end. Substituted hydrazines deliver N-functionalized pyrazoles
+  regioselectively.</p>
+  <p class="pub-actions">
+    <a href="https://pubs.acs.org/doi/10.1021/jacs.2c10746">Journal article</a> ·
+    <a href="{{ '/pdfs/bartholomew-et-al-2022-skeletal-editing-of-pyrimidines-to-pyrazoles-by-formal-carbon-deletion.pdf' | absolute_url }}" class="pdf-link">PDF</a>
+  </p>
+</li>
+
+</ol>
+
+<h2>Theses</h2>
+
+<ul class="pub-list plain">
+  <li class="pub">
+    <p class="pub-meta">
+      <strong>G. L. Bartholomew</strong>.
+      <em>Strategies for Skeletal Diversification of Aromatic Nitrogenous Heterocycles</em>.
+      PhD dissertation, University of California, Berkeley, <strong>2024</strong>.
+      Advisor: Prof. Richmond Sarpong.
+    </p>
+    <p class="pub-actions">
+      <a href="https://escholarship.org/uc/item/41n2m9cb">eScholarship</a> ·
+      <a href="#" class="pdf-link pdf-missing" title="Add a PDF link here">PDF — add link</a>
+    </p>
+  </li>
+  <li class="pub">
+    <p class="pub-meta">
+      <strong>G. L. Bartholomew</strong>. Undergraduate honors thesis,
+      The George Washington University, <strong>2020</strong>. Advisor: Prof. Cynthia Dowd.
+    </p>
+    <p class="pub-actions">
+      <a href="{{ '/pdfs/thesis.pdf' | absolute_url }}" class="pdf-link">PDF</a>
+    </p>
+  </li>
+</ul>
+
+<p class="note">Entries marked <span class="pdf-missing-demo">PDF — add link</span> are waiting on a
+file. To add one, drop the PDF into the <code>pdfs/</code> folder, replace that entry's
+<code>href="#"</code> with
+<code>href="{% raw %}{{ '/pdfs/your-file.pdf' | absolute_url }}{% endraw %}"</code>, and delete
+<code>pdf-missing</code> from its class.</p>

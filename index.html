@@ -3,40 +3,102 @@ layout: default
 title: Home
 ---
 
-<meta charset="utf-8">
-<title>Waiting on an NMR.../</title>
-<meta http-equiv="refresh" content="0; URL=https://gloganbart.github.io//posts/2021-01-01-Logan's-Blog/">
-<link rel="canonical" href="https://gloganbart.github.io//posts/2021-01-01-Logan's-Blog/">
+<div class="hero">
+  <h1 class="hero-name">G. Logan Bartholomew, PhD</h1>
+  <p class="hero-role">Senior Scientist, Discovery Process Chemistry &middot; South San Francisco, CA</p>
+  <p class="hero-links">
+    <a class="btn" href="{{ '/pdfs/LoganBartholomewCV.pdf' | absolute_url }}">Download CV (PDF)</a>
+    <a class="btn btn-quiet" href="mailto:gloganbart@gmail.com">Email</a>
+    <a class="btn btn-quiet" href="https://www.linkedin.com/in/logan-bartholomew-343909158/">LinkedIn</a>
+  </p>
+</div>
 
-<div class="posts">
-  {% for post in paginator.posts %}
-  <div class="post">
-    <h1 class="post-title">
-      <a href="{{ post.url | absolute_url }}">
-        {{ post.title }}
-      </a>
-    </h1>
+<p class="lede">
+  I'm a synthetic chemist working where experiment meets computation. My work centers on
+  inventing reactions that unlock otherwise inaccessible chemical space &mdash; skeletal
+  editing of heteroaromatics, asymmetric catalysis, and photochemistry &mdash; and on turning
+  those reactions into scalable, chromatography-free routes that hold up across a
+  medicinal chemistry campaign.
+</p>
 
-    <span class="post-date">{{ post.date | date_to_string }}</span>
+<p>
+  I earned my PhD in organic chemistry at UC Berkeley with
+  <a href="https://www.sarponggroup.com/">Prof. Richmond Sarpong</a>, where I developed
+  single-atom skeletal editing methods for nitrogen heteroaromatics and built cheminformatic
+  tools to quantify which of those edits most expand accessible chemical space. I now work in
+  Discovery Process Chemistry, where I pair early route development with high-throughput
+  experimentation and computational chemistry to find and remove synthetic bottlenecks.
+</p>
 
-    {{ post.content }}
+<div class="stat-row">
+  <div class="stat">
+    <span class="stat-num">7</span>
+    <span class="stat-label"><a href="{{ '/03_publications/' | absolute_url }}">Publications</a></span>
   </div>
-  {% endfor %}
+  <div class="stat">
+    <span class="stat-num">PhD</span>
+    <span class="stat-label">UC Berkeley, 2024</span>
+  </div>
+  <div class="stat">
+    <span class="stat-num">NSF</span>
+    <span class="stat-label">Graduate Research Fellow</span>
+  </div>
 </div>
 
-<div class="pagination">
-  {% if paginator.next_page %}
-    <a class="pagination-item older" href="{{ paginator.next_page_path | absolute_url }}">Older</a>
-  {% else %}
-    <span class="pagination-item older">Older</span>
-  {% endif %}
-  {% if paginator.previous_page %}
-    {% if paginator.page == 2 %}
-      <a class="pagination-item newer" href="{{ '/' | absolute_url }}">Newer</a>
-    {% else %}
-      <a class="pagination-item newer" href="{{ paginator.previous_page_path | absolute_url }}">Newer</a>
-    {% endif %}
-  {% else %}
-    <span class="pagination-item newer">Newer</span>
-  {% endif %}
+<h2>Explore</h2>
+
+<div class="card-grid">
+  <a class="card" href="{{ '/02_experience/' | absolute_url }}">
+    <strong>Experience</strong>
+    <span>Process chemistry, doctoral research, industry internships.</span>
+  </a>
+  <a class="card" href="{{ '/03_publications/' | absolute_url }}">
+    <strong>Publications</strong>
+    <span>Peer-reviewed work, with a short summary of each paper.</span>
+  </a>
+  <a class="card" href="{{ '/04_presentations/' | absolute_url }}">
+    <strong>Presentations &amp; Awards</strong>
+    <span>Invited and contributed talks, honors, and service.</span>
+  </a>
+  <a class="card" href="{{ '/05_projects/' | absolute_url }}">
+    <strong>Projects</strong>
+    <span>Data compilations and tools, including calculated triplet energies.</span>
+  </a>
+  <a class="card" href="{{ '/06_resources/' | absolute_url }}">
+    <strong>Teaching</strong>
+    <span>Handouts, worksheets, and references for practicing chemists.</span>
+  </a>
+  <a class="card" href="{{ '/07_contact/' | absolute_url }}">
+    <strong>Contact</strong>
+    <span>Get in touch.</span>
+  </a>
 </div>
+
+<h2>At a glance</h2>
+
+<details class="disclosure">
+  <summary>Research interests</summary>
+  <ul>
+    <li><strong>Skeletal editing.</strong> Single-atom insertion, deletion, and transposition in heteroaromatics as a retrosynthetic tactic.</li>
+    <li><strong>Process and scale.</strong> Divergent routes from late-stage common intermediates; crystallization-driven, chromatography-free isolations.</li>
+    <li><strong>Catalysis.</strong> Asymmetric hydrogenation, photoredox, and nickel/photoredox methods.</li>
+    <li><strong>Photochemistry.</strong> Wavelength-dependent reactivity and continuous-flow photochemistry.</li>
+    <li><strong>Data-driven chemistry.</strong> Cheminformatics, multivariate modeling, and computer-aided synthesis planning.</li>
+  </ul>
+</details>
+
+<details class="disclosure">
+  <summary>Education</summary>
+  <ul>
+    <li><strong>PhD, Organic Chemistry</strong> &mdash; University of California, Berkeley (2020&ndash;2024). Advisor: Prof. Richmond Sarpong.</li>
+    <li><strong>BS, Chemistry (ACS certified)</strong> &mdash; The George Washington University (2016&ndash;2020). Advisor: Prof. Cynthia Dowd.</li>
+  </ul>
+</details>
+
+<details class="disclosure">
+  <summary>Technical skills</summary>
+  <p><strong>Synthesis and process.</strong> Air- and moisture-sensitive technique (Schlenk line, glovebox); process development and large-scale reactions; semi-automated synthesis; batch and flow photochemistry; crystallization, recrystallization, and microcrystallization screening; manual and automated flash chromatography.</p>
+  <p><strong>High-throughput experimentation.</strong> HTE design and execution, kit design, and rapid analysis of screening data.</p>
+  <p><strong>Analytical.</strong> HPLC and preparative HPLC including chiral separations; LCMS, GCMS, HRMS; NMR (<sup>1</sup>H, <sup>13</sup>C, <sup>15</sup>N, <sup>19</sup>F, <sup>31</sup>P; COSY, HSQC, HMBC, NOESY, DEPT; variable-temperature and real-time kinetics).</p>
+  <p><strong>Computational.</strong> Python; Git and GitHub; Gaussian 16, Q-Chem, IQmol, Schr&ouml;dinger Maestro (MacroModel, Jaguar, Glide), PyMOL; DFT geometry optimization, transition-state searches, and excited-state calculations; molecular parameterization; multivariate linear regression and classification modeling; cheminformatics.</p>
+</details>

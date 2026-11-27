@@ -12,8 +12,8 @@
     <a class="sidebar-nav-item{% if page.title == 'Home' %} active{% endif %}" href="{{ '/' | absolute_url }}">Home</a>
 
     {% comment %}
-      The code below dynamically generates a sidebar nav of pages with
-      `layout: page` in the front-matter. See readme for usage.
+      Lists every page with `layout: page` in its front matter, ordered by
+      filename (the NN_ prefixes control the order).
     {% endcomment %}
 
     {% assign pages_list = site.pages | sort:"url" %}
@@ -25,9 +25,12 @@
       {% endif %}
     {% endfor %}
 
-      <div class="sidebar-item">
+    <a class="sidebar-nav-item" href="{{ '/pdfs/LoganBartholomewCV.pdf' | absolute_url }}">Download CV (PDF)</a>
+  </nav>
+
+  <div class="sidebar-item">
     <p>
-      &copy; {{ site.time | date: '%Y' }}. All rights reserved.
+      &copy; {{ site.time | date: '%Y' }} {{ site.author.name }}
     </p>
   </div>
 </div>
