@@ -92,7 +92,7 @@ paper does. Type to filter by title, journal, year, author, or keyword.</p>
   diversification in a discovery campaign.</p>
   <p class="pub-actions">
     <a href="https://pubs.acs.org/doi/abs/10.1021/acs.jmedchem.4c02839">Journal article</a> ·
-    <a href="#" class="pdf-link pdf-missing" title="Add a PDF link here">PDF — add link</a>
+    <a href="{{ '/pdfs/papers/bartholomew-et-al-2025-cheminformatic-analysis-of-core-atom-transformations-in-pharmaceutically-relevant-heteroaromatics.pdf' | absolute_url }}" class="pdf-link">PDF</a>
   </p>
 </li>
 
@@ -112,7 +112,7 @@ paper does. Type to filter by title, journal, year, author, or keyword.</p>
   takes the reaction to preparative scale.</p>
   <p class="pub-actions">
     <a href="https://onlinelibrary.wiley.com/doi/10.1002/anie.202423803">Journal article</a> ·
-    <a href="#" class="pdf-link pdf-missing" title="Add a PDF link here">PDF — add link</a>
+    <a href="{{ '/pdfs/papers/bartholomew-et-al-2025-phototransposition-of-indazoles-to-benzimidazoles.pdf' | absolute_url }}" class="pdf-link">PDF</a>
   </p>
 </li>
 
@@ -131,7 +131,7 @@ paper does. Type to filter by title, journal, year, author, or keyword.</p>
   in a route.</p>
   <p class="pub-actions">
     <a href="https://pubs.acs.org/doi/10.1021/jacs.3c11515">Journal article</a> ·
-    <a href="{{ '/pdfs/bartholomew-et-al-2024-14n-to-15n-isotopic-exchange-of-nitrogen-heteroaromatics-through-skeletal-editing.pdf' | absolute_url }}" class="pdf-link">PDF</a>
+    <a href="{{ '/pdfs/papers/bartholomew-et-al-2024-14n-to-15n-isotopic-exchange-of-nitrogen-heteroaromatics-through-skeletal-editing.pdf' | absolute_url }}" class="pdf-link">PDF</a>
   </p>
 </li>
 
@@ -149,7 +149,7 @@ paper does. Type to filter by title, journal, year, author, or keyword.</p>
   regioselectively.</p>
   <p class="pub-actions">
     <a href="https://pubs.acs.org/doi/10.1021/jacs.2c10746">Journal article</a> ·
-    <a href="{{ '/pdfs/bartholomew-et-al-2022-skeletal-editing-of-pyrimidines-to-pyrazoles-by-formal-carbon-deletion.pdf' | absolute_url }}" class="pdf-link">PDF</a>
+    <a href="{{ '/pdfs/papers/bartholomew-et-al-2022-skeletal-editing-of-pyrimidines-to-pyrazoles-by-formal-carbon-deletion.pdf' | absolute_url }}" class="pdf-link">PDF</a>
   </p>
 </li>
 
@@ -182,7 +182,7 @@ paper does. Type to filter by title, journal, year, author, or keyword.</p>
 </ul>
 
 <p class="note">Entries marked <span class="pdf-missing-demo">PDF — add link</span> are waiting on a
-file. To add one, drop the PDF into the <code>pdfs/</code> folder, replace that entry's
+file. To add one, drop the PDF into the <code>pdfs/papers/</code> folder, replace that entry's
 <code>href="#"</code> with
-<code>href="{% raw %}{{ '/pdfs/your-file.pdf' | absolute_url }}{% endraw %}"</code>, and delete
+<code>href="{% raw %}{{ '/pdfs/papers/your-file.pdf' | absolute_url }}{% endraw %}"</code>, and delete
 <code>pdf-missing</code> from its class.</p>

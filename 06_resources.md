@@ -11,8 +11,8 @@ description: Teaching materials by G. Logan Bartholomew — handouts, worksheets
 ## Advanced Organic Chemistry & Lab Techniques
 
 ### Handouts
-- [**Processing NMR Spectra** Using MestReNova]({{ site.url }}/pdfs/teachingmats/CHEM 115 NMR Processing Tutorial.pdf)
-- [**MestReNova Settings** for Publication Quality Spectra]({{ site.url }}/pdfs/teachingmats/CHEM 115 NMR Settings.zip)
+- [**Processing NMR Spectra** Using MestReNova]({{ site.url }}/pdfs/teachingmats/CHEM115_NMR_Processing_Tutorial.pdf)
+- [**MestReNova Settings** for Publication Quality Spectra]({{ site.url }}/pdfs/teachingmats/CHEM115_NMR_Settings.zip)
 - [**List of Resources** for the Practicing Organic Chemist]({{ site.url }}/pdfs/teachingmats/CHEM115_S2022_Resources.pdf)
 
 ### Literature
@@ -26,18 +26,18 @@ description: Teaching materials by G. Logan Bartholomew — handouts, worksheets
 
 #### *Useful Papers*
 - [The Chemist's Companion]({{ site.url }}/pdfs/teachingmats/Pirrung_ChemistsCompanion.pdf)
-- [Clark Still's Initial Report for Flash Column Chromatography]({{ site.url }}/pdfs/teachingmats/Still_FlashColumnChromatography)
-- [Zakarian's Simple Guide to **15-Minute Chromatography**]({{ site.url }}/pdfs/teachingmats/FlashChromaCheatSheets.pdf)
+- [Clark Still's Initial Report for Flash Column Chromatography]({{ site.url }}/pdfs/teachingmats/Still_FlashColumnChromatography.pdf)
+- [Zakarian's Simple Guide to **15-Minute Chromatography**]({{ site.url }}/pdfs/teachingmats/FlashChromaCheatSheet.pdf)
 - [Paul Knochel's Method for Organometallci Titrations]({{ site.url }}/pdfs/papers/organometallic_titrations_knochel.pdf)
 - [Bernhard Spingler on Crystal Growth for XRD]({{ site.url }}/pdfs/papers/spingler_crystallization.pdf)
 
 #### *Perspectives*
 - [Baran on Redox Economy in Synthesis]({{ site.url }}/pdfs/teachingmats/Baran_Redox_Economy_in_Organic_Synthesis.pdf)
 - [Baran on Complexity-Building in Synthesis]({{ site.url }}/pdfs/teachingmats/Baran_Economies_of_synthesis.pdf)
-- [Baran on the Ideal Synthesis]({{ site.url }}/pdfs/teachingmats/Baran_IdealSynthesis)
+- [Baran on the Ideal Synthesis]({{ site.url }}/pdfs/teachingmats/Baran_IdealSynthesis.pdf)
 - [Hoffman on Retrosynthesis]({{ site.url }}/pdfs/teachingmats/Hoffman_RetrosyntheticAnalysis.pdf)
 - [Gianatassio and Baran on Retrosynthesis]({{ site.url }}/pdfs/teachingmats/Gianatassio–Baran_Retrosynthetic_Analysis.pdf)
-- [Corey on Retrosynthesis]({{ site.url }}/pdfs/teachingmats/Corey_RetrosyntheticThinking_EssentialsAndExamples .pdf)
+- [Corey on Retrosynthesis]({{ site.url }}/pdfs/teachingmats/Corey_RetrosyntheticThinking_EssentialsAndExamples.pdf)
 
 
 ## Organic Chemistry I
@@ -70,7 +70,7 @@ description: Teaching materials by G. Logan Bartholomew — handouts, worksheets
 
 ### Useful Literature and Data
 - [Evans' pKa Table]({{ site.url }}/pdfs/semlit/evans_pKa_table.pdf)
-- [Proton and Carbon NMR Solvent Residuals]({{ site.url }}/pdfs/semlit/NMRShiftsSolvents.pdf)
+- [Proton and Carbon NMR Solvent Residuals]({{ site.url }}/pdfs/semlit/NMR_Shifts_Solvents.pdf)
 - [Common Proton NMR Peaks]({{ site.url }}/pdfs/semlit/NMR_CommonRShifts.pdf)
 - [Common Carbon NMR Peaks]({{ site.url }}/pdfs/semlit/13CNMR.pdf)
 
