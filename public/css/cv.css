@@ -507,3 +507,43 @@ a.card span {
   .portrait { float: none; width: 12rem; }
   .bio-links { display: none; }
 }
+
+/* ---------- Justified body text ---------- */
+
+.page p,
+.page li,
+.content > p {
+  text-align: justify;
+  text-justify: inter-word;
+  hyphens: auto;
+  -webkit-hyphens: auto;
+}
+
+/* Things that should stay ragged: citations, link rows, button rows,
+   and anything whose lines are deliberately short. */
+.pub-meta,
+.pub-actions,
+.bio-links,
+.hero-links,
+.hero-role,
+.filter-bar,
+.note,
+.talks li,
+.awards li,
+.service li,
+.contact-list li,
+.card span,
+.stat-label,
+figcaption {
+  text-align: left;
+  hyphens: manual;
+  -webkit-hyphens: manual;
+}
+
+/* ---------- TOC graphics: never upscale, always centred ---------- */
+
+.pub-toc {
+  width: auto;
+  margin-left: auto;
+  margin-right: auto;
+}

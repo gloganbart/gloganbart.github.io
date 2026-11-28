@@ -84,7 +84,7 @@ box below to filter by title, journal, year, author, or keyword.</p>
   <summary>
     <span class="pub-year">2025 &middot; Accounts of Chemical Research</span>
     <h3>Skeletal Editing Strategies Driven by Total Synthesis</h3>
-    <img class="pub-toc" loading="lazy" width="944" height="360"
+    <img class="pub-toc" loading="lazy" width="1100" height="356"
          src="{{ '/pngs/toc/accounts-2025-skeletal-editing.png' | absolute_url }}"
          alt="Table-of-contents graphic: arrows running from a complex natural product through a single-atom skeletal editing hub out to smaller edited heterocyclic scaffolds.">
     <span class="pub-more">Details</span>
