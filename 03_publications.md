@@ -21,7 +21,7 @@ paper does. Type to filter by title, journal, year, author, or keyword.</p>
   <p class="pub-meta">
     J. Roh, J. F. Joung, K. Yu, Z. Tu, <strong>G. L. Bartholomew</strong>, O. A. Santiago-Reyes,
     M. H. Fong, R. Sarpong, S. E. Reisman, C. W. Coley.<br>
-    <em>ACS Central Science</em> <strong>2026</strong>, <em>5</em>, 345.
+    <em>ACS Central Science</em> <strong>2026</strong>, <em>12</em>, 345&ndash;357.
   </p>
   <p>Computer-aided synthesis planning usually commits to specific reagents, leaving groups, and
   protecting-group manipulations far too early, which makes the search tree explode for complex
@@ -32,7 +32,7 @@ paper does. Type to filter by title, journal, year, author, or keyword.</p>
   and natural products.</p>
   <p class="pub-actions">
     <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13022727/">Journal article</a> ·
-    <a href="#" class="pdf-link pdf-missing" title="Add a PDF link here">PDF — add link</a>
+    <a href="{{ '/pdfs/papers/roh-et-al-2026-higher-level-strategies-for-computer-aided-retrosynthesis.pdf' | absolute_url }}" class="pdf-link">PDF</a>
   </p>
 </li>
 
@@ -43,7 +43,7 @@ paper does. Type to filter by title, journal, year, author, or keyword.</p>
     M. Girma, M. B. Dufrisne, A. Sehgal, A. Dailey, K. Heidel, D. Bague, X. Wang,
     <strong>G. L. Bartholomew</strong>, R. Beck, S. Kirby, H. Ball, M. Zainab, S. H. Lee,
     I. Soojhawon, S. M. Noble, C. S. Dowd, R. D. Couch.<br>
-    <em>ACS Infectious Diseases</em> <strong>2026</strong>, <em>12</em>, 2203.
+    <em>ACS Infectious Diseases</em> <strong>2026</strong>, <em>12</em>, 2203&ndash;2215.
   </p>
   <p>IspC is the first committed enzyme of the MEP pathway for isoprenoid biosynthesis. Bacteria
   need it and humans do not, which makes it an appealing antibiotic target against two
@@ -54,7 +54,7 @@ paper does. Type to filter by title, journal, year, author, or keyword.</p>
   selected analogs give a structural basis for further optimization.</p>
   <p class="pub-actions">
     <a href="https://pubs.acs.org/aidcbc/article/12/7/2203/5205296/Structure-Activity-Relationships-among-Inhibitors">Journal article</a> ·
-    <a href="#" class="pdf-link pdf-missing" title="Add a PDF link here">PDF — add link</a>
+    <a href="{{ '/pdfs/papers/girma-et-al-2026-structure-activity-relationships-among-inhibitors-of-dxr-ispc.pdf' | absolute_url }}" class="pdf-link">PDF</a>
   </p>
 </li>
 
