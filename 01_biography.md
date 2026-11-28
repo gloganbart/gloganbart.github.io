@@ -11,33 +11,29 @@ description: Biography of G. Logan Bartholomew — synthetic and process chemist
        width="900" height="1350" alt="Portrait of G. Logan Bartholomew">
 </figure>
 
-<p class="lede">I'm a synthetic chemist who develops new reactions, especially the kind
-that turn a molecule nobody can make into one that's a few steps away.</p>
+<p class="lede">I'm a synthetic chemist, and I develop new reactions.</p>
 
-I was born and raised in Louisville, Kentucky, and I'll happily tell anyone it's a great place to
-be from. I went to college in Washington, DC, spent two summers interning in Boston, and came west
+I was born and raised in Louisville, Kentucky, and I'm proud to be from there. I went to college in Washington, DC, spent two summers interning in Boston, and came west
 for graduate school at UC Berkeley. I've stayed ever since and now live in San Francisco.
 
 I always wanted to improve medicine rather than practice it, and chemistry turned out to be the
 most direct way to do that. I got my start in medicinal chemistry at George Washington University
 in Prof. Cynthia Dowd's lab, where I built a short, modular synthesis of fosmidomycin analogs,
-inhibitors of an enzyme that the malaria and tuberculosis pathogens need but people don't. Making
-a compound, sending it off for testing, and using the results to decide what to make next is how
-I learned that a good route is what sets the pace of a drug program.
+inhibitors of an enzyme that the malaria and tuberculosis pathogens need but people don't. That work also
+included structure&ndash;activity studies and prodrug evaluation.
 
 At Berkeley, with Prof. Richmond Sarpong, I worked on reactions that change a single atom in the
 core of a ring instead of decorating its edges. A pyrimidine that contracts to a pyrazole by
 losing a carbon, an indazole that rearranges to a benzimidazole under light, a ring nitrogen
-swapped for its <sup>15</sup>N isotope: each one connects a hard-to-make compound to an easy one
-that's a single atom away. I also wrote the cheminformatic tools to ask which single-atom changes
+swapped for its <sup>15</sup>N isotope. I also wrote the cheminformatic tools to ask which single-atom changes
 would open up the most new chemical space, work published in the *Journal of Medicinal
 Chemistry*.
 
 Now I'm in Discovery Process Chemistry at Merck, an early-stage group that works alongside
-discovery chemists to find what's slowing a program down and invent a way around it. That has
+discovery chemists to identify synthetic bottlenecks and develop routes around them. That has
 meant developing asymmetric hydrogenations, photoredox C&ndash;N couplings, and selective
-single-atom changes, and designing divergent routes from late-stage intermediates so one sequence
-keeps paying off as a series evolves. A lot of it runs through high-throughput experimentation
+single-atom changes, and designing divergent routes from late-stage intermediates that stay
+useful as a series evolves. Much of this work uses high-throughput experimentation
 and flow photochemistry. More is on the [experience]({{ '/02_experience/' | absolute_url }}) and
 [publications]({{ '/03_publications/' | absolute_url }}) pages.
 
