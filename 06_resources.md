@@ -4,7 +4,7 @@ title: Teaching
 description: Teaching materials by G. Logan Bartholomew — handouts, worksheets, lab lecture recordings, and reference data for organic chemistry.
 ---
 
-<p class="lede">Handouts, recordings, worksheets, and reference data from courses I have taught at UC Berkeley. Free for anyone to use.</p>
+<p class="lede">Handouts, recordings, worksheets, and reference data from courses I have taught at UC Berkeley. Free to use.</p>
 
 
 ---

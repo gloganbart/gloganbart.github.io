@@ -4,32 +4,31 @@ title: Experience
 description: Professional and research experience of G. Logan Bartholomew — process chemistry, doctoral research at UC Berkeley, and industry internships.
 ---
 
-<p class="lede">A chronological view of my research and professional work. Expand any role for detail.</p>
+<p class="lede">Research and professional experience, most recent first. Expand any role for detail.</p>
 
 <details class="disclosure" open>
   <summary><span class="dates">Mar 2025 &ndash; present</span><span class="role">Senior Scientist, Discovery Process Chemistry</span><span class="org">Merck &amp; Co., Inc. &middot; South San Francisco, CA</span></summary>
 
-  <p>I work with discovery teams to find and remove synthetic bottlenecks early, designing
-  divergent routes from late-stage common intermediates so that a single sequence keeps
-  serving a program as its chemical series evolves.</p>
+  <p>I work with discovery teams to identify and address synthetic bottlenecks at an early
+  stage, designing divergent routes from late-stage common intermediates so that one sequence
+  remains applicable as a program's chemical series changes.</p>
 
   <ul>
-    <li>Develop new catalytic and photochemical methods where no practical route exists, including asymmetric hydrogenation, selective skeletal edits, and photoredox C&ndash;N couplings.</li>
-    <li>Shorten and simplify routes to improve throughput and reduce purification burden, favoring crystallization over chromatography wherever possible.</li>
+    <li>Develop catalytic and photochemical methods where no practical route exists, including asymmetric hydrogenation, selective skeletal edits, and photoredox C&ndash;N couplings.</li>
+    <li>Shorten and simplify routes to improve throughput and reduce purification burden, using crystallization in place of chromatography where possible.</li>
     <li>Support larger-scale deliveries of advanced intermediates for downstream studies.</li>
     <li>Contribute to site capabilities in high-throughput experimentation and flow photochemistry.</li>
   </ul>
 
-  <p class="note">Program-specific details are omitted here. Happy to discuss what I can in conversation.</p>
+  <p class="note">Program-specific details are omitted.</p>
 </details>
 
 <details class="disclosure" open>
   <summary><span class="dates">Oct 2020 &ndash; Dec 2024</span><span class="role">Graduate Student Researcher</span><span class="org">University of California, Berkeley &middot; Sarpong Group</span></summary>
 
   <p>My doctoral work developed single-atom skeletal editing methods for nitrogen
-  heteroaromatics, together with the computational and data-driven tools to decide which
-  such edits are worth developing in the first place. The work is collected in my
-  dissertation,
+  heteroaromatics, along with computational and data-driven tools for assessing which such
+  edits are worth developing. The work is collected in my dissertation,
   <a href="https://escholarship.org/uc/item/41n2m9cb"><em>Strategies for Skeletal Diversification of Aromatic Nitrogenous Heterocycles</em></a> (2024).</p>
 
   <h4>Methodology and reagent development</h4>
@@ -43,7 +42,7 @@ description: Professional and research experience of G. Logan Bartholomew — pr
 
   <h4>Computational and data-driven research</h4>
   <ul>
-    <li>Built a cheminformatic platform to quantify how far individual skeletal edits expand accessible chemical space across large libraries of pharmaceutically relevant heteroaromatics.</li>
+    <li>Built a cheminformatic platform for quantifying how far individual skeletal edits expand accessible chemical space across large libraries of pharmaceutically relevant heteroaromatics.</li>
     <li>With the Sigman group (University of Utah), built predictive models using multivariate linear regression and classification.</li>
     <li>With the Coley group (MIT), developed retrosynthetic prediction software for natural product synthesis.</li>
     <li>With the Grzybowski group (UNIST), developed a programmatic platform for reaction outcome prediction.</li>

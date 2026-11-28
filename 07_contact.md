@@ -4,7 +4,7 @@ title: Contact
 description: How to reach G. Logan Bartholomew.
 ---
 
-<p class="lede">The best way to reach me is email. I'm glad to talk about synthesis, process
+<p class="lede">Email is the best way to reach me. I'm happy to discuss synthesis, process
 chemistry, skeletal editing, or data-driven approaches to route design.</p>
 
 <ul class="contact-list">
@@ -14,4 +14,4 @@ chemistry, skeletal editing, or data-driven approaches to route design.</p>
   <li><strong>CV</strong> — <a href="{{ '/pdfs/LoganBartholomewCV.pdf' | absolute_url }}">download as PDF</a></li>
 </ul>
 
-<p>Based in the San Francisco Bay Area.</p>
+<p>Based in San Francisco.</p>

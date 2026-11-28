@@ -4,14 +4,13 @@ title: Projects
 description: Data compilations and tools by G. Logan Bartholomew, including calculated triplet energies for common photocatalysts.
 ---
 
-<p class="lede">Reference data and tools I've built and found useful. If you use one of these,
-I'd be glad to hear about it.</p>
+<p class="lede">Reference data and tools I have compiled or built.</p>
 
 ## Cheminformatic analysis of skeletal edits
 
 A platform for quantifying how much each core-atom transformation expands the chemical space
-reachable from a given library of heteroaromatics &mdash; a way of deciding which skeletal
-editing methods are worth developing. Described in
+reachable from a given library of heteroaromatics, as a basis for deciding which skeletal editing
+methods are worth developing. Described in
 *[J. Med. Chem.](https://pubs.acs.org/doi/abs/10.1021/acs.jmedchem.4c02839)* **2025**, *68*, 6027.
 
 ---
