@@ -1,7 +1,7 @@
 ---
 layout: page
 title: Biography
-description: Biography of G. Logan Bartholomew, PhD — synthetic and process chemist working at the interface of catalysis, computation, high-throughput experimentation, and cheminformatics.
+description: Biography of G. Logan Bartholomew — synthetic and process chemist, Louisville native, San Francisco resident, and enthusiastic amateur cook, guitarist, and photographer.
 ---
 
 <figure class="portrait">
@@ -11,47 +11,32 @@ description: Biography of G. Logan Bartholomew, PhD — synthetic and process ch
        width="900" height="1350" alt="Portrait of G. Logan Bartholomew">
 </figure>
 
-<p class="lede">I'm a synthetic chemist who works at the interface of experiment and computation,
-inventing reactions that open chemical space and turning them into routes that scale.</p>
+<p class="lede">I'm a synthetic chemist who works where experiment meets computation &mdash;
+inventing reactions that open up chemical space, then turning them into routes that scale.</p>
 
-My route into chemistry ran through **The George Washington University**, where I worked with
-Prof. Cynthia Dowd on fosmidomycin-derived inhibitors of DXR, an enzyme bacteria need and humans
-lack. That project set the pattern for much of what came later: a synthetic problem with a
-biological point to it, and an answer judged by whether the compounds could actually be made in
-quantity. Two summers at **Vertex Pharmaceuticals** sharpened the same instinct from the other
-direction — one in process chemistry developing a route to an advanced intermediate, one in
-chemical development using DFT to understand why a Buchwald–Hartwig amination behaved the way it
-did.
+I was born and raised in **Louisville, Kentucky**, and I'll tell anyone who asks. From there I
+went east for college in **Washington, DC**, spent a couple of summers interning in **Boston**,
+and headed west for graduate school at **UC Berkeley**. I've lived in **San Francisco** ever
+since, which still feels like a good trade.
 
-At **UC Berkeley**, in the group of Prof. Richmond Sarpong, I spent four years on what has come to
-be called *skeletal editing*: changing the core atoms of a molecule rather than decorating its
-periphery. I developed a method that deletes a carbon from a pyrimidine to give a pyrazole, a way
-to exchange the nitrogen in an azine for <sup>15</sup>N without rebuilding the ring, and a
-photochemical transposition that walks a nitrogen around an indazole to make a benzimidazole. Each
-started from a practical frustration — the compound you want is one atom away from the compound
-you can make, and there is no good way to cross that gap.
+The through-line in my work is *skeletal editing* &mdash; changing the atoms at the core of a
+molecule instead of decorating its edges. The compound you want is often one atom away from the
+compound you can actually make, and there's frequently no good way to cross that gap. My doctoral
+work with Prof. Richmond Sarpong built several ways across it, and a cheminformatic platform to
+work out which gaps are most worth bridging in the first place. These days, in discovery process
+chemistry, the same instinct shows up as a different question: what's blocking this program, and
+what route gets around it at scale? If you want the specifics, they're on the
+[experience]({{ '/02_experience/' | absolute_url }}) and
+[publications]({{ '/03_publications/' | absolute_url }}) pages.
 
-That work raised a question the bench alone couldn't answer: of all the possible core-atom
-transformations, which ones are actually worth developing? So I built a cheminformatic platform to
-quantify how much new chemical space each edit opens across large libraries of pharmaceutically
-relevant heteroaromatics. The same instinct pulled me into collaborations on computer-aided
-synthesis planning with the Coley group at MIT and the Grzybowski group at UNIST, and into
-data-driven modeling with the Sigman group at Utah.
-
-Today I work in **Discovery Process Chemistry**, where the job is to find what's blocking a
-program and build a route around it — often a divergent one from a late-stage common intermediate,
-so that a single sequence keeps serving a project as its chemical series evolves. Sometimes that
-means a new catalytic method; often it means making something scale without chromatography. I work
-closely with high-throughput experimentation, flow photochemistry, and computational chemistry,
-and I find the problems most interesting where those three meet.
-
-Outside the lab I organize the **Bay Area Chemistry Symposium**, and I spent several years teaching
-undergraduate organic chemistry at Berkeley and volunteering with **Bay Area Scientists in
-Schools**. The teaching materials I wrote are [freely available here]({{ '/06_resources/' | absolute_url }}) —
-they get more use than anything else on this site.
+Away from the bench, I play guitar, run and swim, and get to the mountains to ski or onto a golf
+course whenever I can. I travel as often as I'm able &mdash; China and Japan most recently, and
+I'm working on both languages, with mixed but improving results. At home I cook and bake a great
+deal, which is really just synthesis with better yields and a more forgiving workup. I'm also an
+enthusiastic photographer, usually with a camera along wherever I end up.
 
 <p class="bio-links">
   <a class="btn" href="{{ '/pdfs/LoganBartholomewCV.pdf' | absolute_url }}">Download CV (PDF)</a>
-  <a class="btn btn-quiet" href="{{ '/02_experience/' | absolute_url }}">Full experience</a>
+  <a class="btn btn-quiet" href="{{ '/02_experience/' | absolute_url }}">Experience</a>
   <a class="btn btn-quiet" href="{{ '/07_contact/' | absolute_url }}">Get in touch</a>
 </p>
