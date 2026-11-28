@@ -252,16 +252,10 @@ a.card span {
   padding: 0;
 }
 
-.pub {
-  border-left: 3px solid var(--rule);
-  padding: 0 0 .25rem 1rem;
-  margin-bottom: 1.75rem;
-}
-
-.pub:hover { border-left-color: var(--accent); }
+.pub { margin-bottom: 1.25rem; }
 
 .pub h3 {
-  margin: .15rem 0 .35rem;
+  margin: .15rem 0 .6rem;
   font-size: 1.12rem;
   line-height: 1.3;
 }
@@ -398,3 +392,82 @@ a.card span {
 .pub-actions { font-family: "PT Sans", Helvetica, Arial, sans-serif; font-size: .85rem; }
 .footnote { font-size: .8rem; color: var(--muted); }
 .smallcaps { font-variant: small-caps; }
+
+
+/* ---------- Publication tiles (TOC graphic + disclosure) ---------- */
+
+.pub-card {
+  border: 1px solid var(--rule);
+  border-radius: 6px;
+  background: #fff;
+  overflow: hidden;
+  transition: border-color .15s ease, box-shadow .15s ease;
+}
+
+.pub-card:hover { border-color: var(--accent); }
+
+.pub-card > summary {
+  display: block;            /* Safari needs this before list-style takes */
+  list-style: none;
+  cursor: pointer;
+  padding: 1rem 1.1rem;
+  position: relative;
+}
+
+.pub-card > summary::-webkit-details-marker { display: none; }
+.pub-card > summary:focus-visible { outline: 2px solid var(--accent); outline-offset: -3px; }
+
+.pub-card > summary h3 { margin: .2rem 0 .75rem; }
+
+.pub-toc {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-width: 100%;
+  border: 1px solid var(--rule);
+  border-radius: 4px;
+  background: #fff;
+}
+
+/* "Details" affordance under the graphic */
+.pub-more {
+  display: inline-block;
+  margin-top: .7rem;
+  font-family: "PT Sans", Helvetica, Arial, sans-serif;
+  font-size: .82rem;
+  font-weight: 700;
+  letter-spacing: .03em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+
+.pub-more::before {
+  content: "\25B8";
+  display: inline-block;
+  margin-right: .35rem;
+  transition: transform .15s ease;
+}
+
+.pub-card[open] > summary .pub-more::before { transform: rotate(90deg); }
+.pub-card[open] > summary .pub-more { color: var(--muted); }
+.pub-card[open] > summary .pub-more::after { content: " (hide)"; text-transform: none; }
+
+.pub-body {
+  padding: 0 1.1rem 1rem;
+  border-top: 1px solid var(--rule);
+  margin-top: .25rem;
+  padding-top: .9rem;
+}
+
+.pub-list.plain .pub {
+  border: 1px solid var(--rule);
+  border-radius: 6px;
+  padding: .9rem 1.1rem;
+  background: #fff;
+}
+
+@media print {
+  .pub-card > summary .pub-more { display: none; }
+  .pub-body { display: block !important; }
+  .pub-card { page-break-inside: avoid; }
+}
