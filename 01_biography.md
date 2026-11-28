@@ -11,25 +11,39 @@ description: Biography of G. Logan Bartholomew — synthetic and process chemist
        width="900" height="1350" alt="Portrait of G. Logan Bartholomew">
 </figure>
 
-<p class="lede">I'm a synthetic chemist working at the interface of experiment and
-computation.</p>
+<p class="lede">I'm a synthetic chemist who develops new reactions, especially the kind
+that turn a molecule nobody can make into one that's a few steps away.</p>
 
-I was born and raised in Louisville, Kentucky, and I'm proud to be from there. I studied chemistry
-in Washington, DC, interned in Boston during two summers, and moved to the Bay Area for graduate
-school at UC Berkeley. I live in San Francisco.
+I was born and raised in Louisville, Kentucky, and I'll happily tell anyone it's a great place to
+be from. I went to college in Washington, DC, spent two summers interning in Boston, and came west
+for graduate school at UC Berkeley. I've stayed ever since and now live in San Francisco.
 
-My work centers on skeletal editing: changing the atoms at the core of a molecule rather than
-modifying its periphery. A target compound is often one atom away from a compound that can be
-made readily, and there is frequently no direct route between them. My doctoral work with Prof.
-Richmond Sarpong developed several such methods, along with a cheminformatic platform for
-assessing which transformations would most expand accessible chemical space. I now work in
-discovery process chemistry, where the problem is finding what limits a program and designing a
-route around it at scale. Details are on the [experience]({{ '/02_experience/' | absolute_url }})
-and [publications]({{ '/03_publications/' | absolute_url }}) pages.
+I always wanted to improve medicine rather than practice it, and chemistry turned out to be the
+most direct way to do that. I got my start in medicinal chemistry at George Washington University
+in Prof. Cynthia Dowd's lab, where I built a short, modular synthesis of fosmidomycin analogs,
+inhibitors of an enzyme that the malaria and tuberculosis pathogens need but people don't. Making
+a compound, sending it off for testing, and using the results to decide what to make next is how
+I learned that a good route is what sets the pace of a drug program.
 
-Outside of work I play guitar, run, and swim, and I ski and golf when I can. I travel when
-possible, most recently to China and Japan, and I am learning Mandarin and Japanese. I cook and
-bake, and I take photographs.
+At Berkeley, with Prof. Richmond Sarpong, I worked on reactions that change a single atom in the
+core of a ring instead of decorating its edges. A pyrimidine that contracts to a pyrazole by
+losing a carbon, an indazole that rearranges to a benzimidazole under light, a ring nitrogen
+swapped for its <sup>15</sup>N isotope: each one connects a hard-to-make compound to an easy one
+that's a single atom away. I also wrote the cheminformatic tools to ask which single-atom changes
+would open up the most new chemical space, work published in the *Journal of Medicinal
+Chemistry*.
+
+Now I'm in Discovery Process Chemistry at Merck, an early-stage group that works alongside
+discovery chemists to find what's slowing a program down and invent a way around it. That has
+meant developing asymmetric hydrogenations, photoredox C&ndash;N couplings, and selective
+single-atom changes, and designing divergent routes from late-stage intermediates so one sequence
+keeps paying off as a series evolves. A lot of it runs through high-throughput experimentation
+and flow photochemistry. More is on the [experience]({{ '/02_experience/' | absolute_url }}) and
+[publications]({{ '/03_publications/' | absolute_url }}) pages.
+
+Away from the bench I play guitar, run, and swim, and I ski and golf whenever I get the chance.
+I travel as much as I can (most recently to China and Japan) and I'm learning Mandarin and
+Japanese. I also cook, bake, and take a lot of photographs.
 
 <p class="bio-links">
   <a class="btn" href="{{ '/pdfs/LoganBartholomewCV.pdf' | absolute_url }}">Download CV (PDF)</a>
