@@ -73,7 +73,7 @@ paper does. Type to filter by title, journal, year, author, or keyword.</p>
   beyond the targets that prompted them.</p>
   <p class="pub-actions">
     <a href="https://pubs.acs.org/doi/abs/10.1021/acs.accounts.5c00174">Journal article</a> ·
-    <a href="#" class="pdf-link pdf-missing" title="Add a PDF link here">PDF — add link</a>
+    <a href="{{ '/pdfs/papers/kim-et-al-2025-skeletal-editing-strategies-driven-by-total-synthesis.pdf' | absolute_url }}" class="pdf-link">PDF</a>
   </p>
 </li>
 
@@ -166,8 +166,7 @@ paper does. Type to filter by title, journal, year, author, or keyword.</p>
       Advisor: Prof. Richmond Sarpong.
     </p>
     <p class="pub-actions">
-      <a href="https://escholarship.org/uc/item/41n2m9cb">eScholarship</a> ·
-      <a href="#" class="pdf-link pdf-missing" title="Add a PDF link here">PDF — add link</a>
+      <a href="https://escholarship.org/uc/item/41n2m9cb">Read on eScholarship</a>
     </p>
   </li>
   <li class="pub">
@@ -181,8 +180,6 @@ paper does. Type to filter by title, journal, year, author, or keyword.</p>
   </li>
 </ul>
 
-<p class="note">Entries marked <span class="pdf-missing-demo">PDF — add link</span> are waiting on a
-file. To add one, drop the PDF into the <code>pdfs/papers/</code> folder, replace that entry's
-<code>href="#"</code> with
-<code>href="{% raw %}{{ '/pdfs/papers/your-file.pdf' | absolute_url }}{% endraw %}"</code>, and delete
-<code>pdf-missing</code> from its class.</p>
+<p class="note">To add a PDF to an entry, drop the file into the <code>pdfs/papers/</code>
+folder and set that entry's link to
+<code>href="{% raw %}{{ '/pdfs/papers/your-file.pdf' | absolute_url }}{% endraw %}"</code>.</p>
