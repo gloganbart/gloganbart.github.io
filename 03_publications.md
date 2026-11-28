@@ -251,7 +251,3 @@ links. Type below to filter by title, journal, year, author, or keyword.</p>
     </p>
   </li>
 </ul>
-
-<p class="note">Graphics are the table-of-contents images from the published papers. To add a PDF to
-an entry, drop the file into the <code>pdfs/papers/</code> folder and set that entry's link to
-<code>href="{% raw %}{{ '/pdfs/papers/your-file.pdf' | absolute_url }}{% endraw %}"</code>.</p>
