@@ -21,9 +21,9 @@ box below to filter by title, journal, year, author, or keyword.</p>
   <summary>
     <span class="pub-year">2026 &middot; ChemRxiv (preprint)</span>
     <h3>A Direct, Photomediated, Decarboxylative Copper-Catalyzed C&ndash;N Coupling between Bicyclo[1.1.1]pentane Carboxylic Acids and Lactams</h3>
-    <img class="pub-toc" loading="lazy" width="1000" height="138"
+    <img class="pub-toc" loading="lazy" width="1000" height="528"
          src="{{ '/pngs/toc/chemrxiv-2026-bcp-lactam-coupling.png' | absolute_url }}"
-         alt="Scheme: a BCP carboxylic acid undergoes iridium-photocatalyzed oxidative decarboxylation with a carbonate base to give a BCP radical and CO2, which a copper catalyst couples with a nitrogen nucleophile to form the C–N bond.">
+         alt="Table-of-contents graphic: a lactam N–H coupled with a BCP carboxylic acid using an iridium photocatalyst, copper co-catalyst, Cs2CO3 and DTBP in DCE under 450 nm LEDs and air, highlighting cooperative metallaphotoredox C–N coupling, unactivated carboxylic acid partners, and a scalable variant with photoflow.">
     <span class="pub-more">Details</span>
   </summary>
   <div class="pub-body">
