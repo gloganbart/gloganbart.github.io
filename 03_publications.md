@@ -124,12 +124,21 @@ box below to filter by title, journal, year, author, or keyword.</p>
       <strong>G. L. Bartholomew</strong>, L. J. Karas, R. M. Eason, C. S. Yeung, M. S. Sigman, R. Sarpong.<br>
       <em>Journal of Medicinal Chemistry</em> <strong>2025</strong>, <em>68</em>, 6027&ndash;6040.
     </p>
-    <p>Heteroaromatics are present in a large share of pharmaceuticals, and skeletal edits that
-    swap, insert, or delete core atoms access regions that peripheral functionalization does not.
-    The relative impact of these transformations had not previously been quantified. This work
-    establishes a cheminformatic platform that measures how far each transformation expands
-    accessible chemical space across large libraries, providing a framework for prioritizing
-    methods development, particularly for late-stage diversification in a discovery campaign.</p>
+    <p>Heteroaromatics are present in a large share of pharmaceuticals, and reactions that swap,
+    insert, or delete a core atom give compounds that peripheral functionalization cannot. This
+    paper asks which of those reactions would be most worth developing, a question that had not
+    been answered quantitatively.</p>
+    <p>I wrote the code for the platform. It extracts molecules containing 11 common
+    heteroaromatic rings from the Enamine REAL lead-like library (over 275 million of its 613
+    million compounds), Mcule, and ChEMBL. It then applies every ring-to-ring transformation in
+    silico using RDKit reaction SMARTS and checks each product against the starting library to
+    count how many have not been made or catalogued before. Because some transformations give more
+    than one product per starting molecule, results are normalized to the number of starting
+    compounds and to the size of each product class. Ring contractions generally give more new
+    compounds than ring expansions, multiple-atom changes give the most new compounds overall
+    (pyrazole to furan ranks highest), and a separate analysis ranks the single-atom changes. The
+    result is a quantitative basis for prioritizing methods development, particularly for
+    late-stage diversification in a discovery campaign.</p>
     <p class="pub-actions">
       <a href="https://pubs.acs.org/doi/abs/10.1021/acs.jmedchem.4c02839">Journal article</a> ·
       <a href="{{ '/pdfs/papers/bartholomew-et-al-2025-cheminformatic-analysis-of-core-atom-transformations-in-pharmaceutically-relevant-heteroaromatics.pdf' | absolute_url }}" class="pdf-link">PDF</a>
@@ -185,10 +194,19 @@ box below to filter by title, journal, year, author, or keyword.</p>
       <em>Journal of the American Chemical Society</em> <strong>2024</strong>, <em>146</em>, 2950&ndash;2958.
     </p>
     <p>Isotopically labeled heteroaromatics are usually prepared from labeled starting materials,
-    which is costly and limits flexibility. This method instead exchanges the nitrogen already
-    present in the ring of a finished compound, through a mild, direct, one-pot transaminative
-    sequence that opens and recloses the ring. Because the label is installed last, the method is
-    applicable to complex molecules late in a route.</p>
+    which is costly and limits flexibility. This method instead exchanges the nitrogen already in
+    the ring of a finished pyridine or pyrimidine. The heterocycle is triflylated, a
+    <sup>15</sup>N-labeled aspartate diester opens and recloses the ring, and elimination of the
+    succinyl group gives the labeled product, all in one pot. Because the label is installed last,
+    the method works on complex, drug-like molecules late in a route, and more than 40 substrates
+    are reported.</p>
+    <p>For the computational part, I calculated DFT descriptors for each substrate and its
+    triflylated intermediate and, with the Sigman group, used them to build classification models
+    that predict how well a substrate will label. Single-node decision trees found that one
+    feature, the computed N&ndash;C6 bond length, separates substrates above and below 30%
+    <sup>15</sup>N incorporation with 94% accuracy, and above and below 80% with 90% accuracy. Both
+    models held up on a separate validation set of complex pyridines (83% and 85%), so they can be
+    used to judge whether a new substrate is worth trying before running it.</p>
     <p class="pub-actions">
       <a href="https://pubs.acs.org/doi/10.1021/jacs.3c11515">Journal article</a> ·
       <a href="{{ '/pdfs/papers/bartholomew-et-al-2024-14n-to-15n-isotopic-exchange-of-nitrogen-heteroaromatics-through-skeletal-editing.pdf' | absolute_url }}" class="pdf-link">PDF</a>
@@ -213,10 +231,17 @@ box below to filter by title, journal, year, author, or keyword.</p>
       <em>Journal of the American Chemical Society</em> <strong>2022</strong>, <em>144</em>, 22309&ndash;22315.
     </p>
     <p>A practical method for deleting a carbon from a pyrimidine to give the corresponding
-    pyrazole, in high yield and with broad functional group tolerance. It allows the directing
-    ability and predictable functionalization of a pyrimidine to be used throughout a synthesis,
-    with conversion to the pyrazole at the end. Substituted hydrazines give N-functionalized
-    pyrazoles regioselectively.</p>
+    pyrazole. Triflic anhydride activates the pyrimidine at room temperature and hydrazine then
+    rebuilds the ring in one pot, in high yield and with broad functional group tolerance. This
+    allows the directing ability and predictable functionalization of a pyrimidine to be used
+    throughout a synthesis, with conversion to the pyrazole at the end. Substituted hydrazines give
+    N-functionalized pyrazoles regioselectively.</p>
+    <p>I used DFT calculations to choose the activator and to work out the mechanism. Calculated
+    LUMO energies showed that N-triflylation lowers the pyrimidine LUMO well beyond what
+    N-methylation, the activation used previously, achieves, which pointed to triflic anhydride. I
+    then mapped the pathway: Fukui indices account for which nitrogen is triflylated, hydrazine
+    addition at C6 is rate-limiting, and the ring opens by a 6&pi; electrocyclic ring opening from
+    the neutral intermediate rather than from the charged species or by aminal collapse.</p>
     <p class="pub-actions">
       <a href="https://pubs.acs.org/doi/10.1021/jacs.2c10746">Journal article</a> ·
       <a href="{{ '/pdfs/papers/bartholomew-et-al-2022-skeletal-editing-of-pyrimidines-to-pyrazoles-by-formal-carbon-deletion.pdf' | absolute_url }}" class="pdf-link">PDF</a>
