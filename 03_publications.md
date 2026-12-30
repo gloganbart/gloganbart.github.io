@@ -19,6 +19,46 @@ box below to filter by title, journal, year, author, or keyword.</p>
 <li class="pub">
 <details class="pub-card">
   <summary>
+    <span class="pub-year">2026 &middot; ChemRxiv (preprint)</span>
+    <h3>A Direct, Photomediated, Decarboxylative Copper-Catalyzed C&ndash;N Coupling between Bicyclo[1.1.1]pentane Carboxylic Acids and Lactams</h3>
+    <img class="pub-toc" loading="lazy" width="1000" height="138"
+         src="{{ '/pngs/toc/chemrxiv-2026-bcp-lactam-coupling.png' | absolute_url }}"
+         alt="Scheme: a BCP carboxylic acid undergoes iridium-photocatalyzed oxidative decarboxylation with a carbonate base to give a BCP radical and CO2, which a copper catalyst couples with a nitrogen nucleophile to form the C–N bond.">
+    <span class="pub-more">Details</span>
+  </summary>
+  <div class="pub-body">
+    <p class="pub-meta">
+      <strong>G. L. Bartholomew</strong>, Y. Wang.<br>
+      <em>ChemRxiv</em> <strong>2026</strong>, preprint, not yet peer reviewed.
+    </p>
+    <p>Bicyclo[1.1.1]pentanes (BCPs) are used in drug design as three-dimensional replacements for
+    phenyl rings, but putting a nitrogen on one usually means starting from [1.1.1]propellane or a
+    preactivated BCP reagent. This paper couples native BCP carboxylic acids directly with lactams,
+    which are weak N&ndash;H nucleophiles that had not been coupled this way. Under blue light, an
+    iridium photocatalyst oxidizes the carboxylate, which loses CO<sub>2</sub> to give the BCP
+    radical; a copper catalyst captures the radical and forms the C&ndash;N bond, with
+    di-<em>tert</em>-butyl peroxide as the terminal oxidant. The conditions tolerate air, and the
+    scope covers 37 products from phenyl- and ester-substituted BCP acids, including five-, six-,
+    and seven-membered lactams and isoindolinones.</p>
+    <p>The work started from a practical need on an internal program, and the first-generation
+    conditions met it. When analogs then had to be made on larger scale, those heterogeneous
+    conditions gave only 31% yield on 2 g. We developed homogeneous second-generation conditions
+    (an organic photocatalyst, 3CzClIPN, in place of iridium, with Cu(MeCN)<sub>4</sub>BF<sub>4</sub>
+    and BTMG in acetonitrile), using high-throughput experimentation to set catalyst loadings. These
+    gave 79% yield on 2 g in batch and 59% in photoflow. Across the scope, comparing isolated yield
+    with UPLC conversion separated substrates limited by slow activation from those lost to side
+    reactions, such as radical C&ndash;H alkylation at methoxy and benzylic positions.</p>
+    <p class="pub-actions">
+      <a href="https://doi.org/10.26434/chemrxiv.15013845/v2">Preprint</a> ·
+      <a href="{{ '/pdfs/papers/bartholomew-et-al-2026-photomediated-decarboxylative-copper-catalyzed-c-n-coupling-of-bcp-acids-and-lactams.pdf' | absolute_url }}" class="pdf-link">PDF</a>
+    </p>
+  </div>
+</details>
+</li>
+
+<li class="pub">
+<details class="pub-card">
+  <summary>
     <span class="pub-year">2026 &middot; ACS Central Science</span>
     <h3>Higher-Level Strategies for Computer-Aided Retrosynthesis</h3>
     <img class="pub-toc" loading="lazy" width="1000" height="613"
